@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Alex Zavalla — Creative Technologist, Photographer, Filmmaker and Developer" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Alexis Zavalla — Creative Technologist, Photographer, Filmmaker and Developer" width="100%" />
 </p>
 
 <!--
@@ -8,7 +8,7 @@ Language: English.
 Visual tone: cinematic, editorial, restrained.
 -->
 
-# ALEX ZAVALLA
+# ALEXIS ZAVALLA
 
 ### Creative Technologist · Photographer · Filmmaker · Developer
 

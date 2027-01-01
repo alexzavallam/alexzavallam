@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Alex Zavalla — Creative Technologist, Photographer, Filmmaker and Developer" width="100%" />
+</p>
+
 <!--
 Profile direction: hybrid creative technology.
 Language: English.

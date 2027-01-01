@@ -1,75 +1,74 @@
+<!--
+Profile direction: hybrid creative technology.
+Language: English.
+Visual tone: cinematic, editorial, restrained.
+-->
+
 # ALEX ZAVALLA
 
 ### Creative Technologist · Photographer · Filmmaker · Developer
 
-*Creativity shapes the vision. Technology makes it possible.*
-
-I work at the intersection of visual storytelling, creative practice and technology.
-
-My professional background in photography and filmmaking informs the way I approach ideas: with attention to perspective, composition, narrative and communication. I bring that creative perspective into my programming projects and my ongoing exploration of cybersecurity.
-
-I enjoy learning across disciplines, experimenting with new tools and building practical digital experiences.
+*I build visual stories and digital experiences where creativity meets technology.*
 
 ---
 
-## About Me
+## 01 / THE POINT OF VIEW
 
-- 📷 **Photography** — professional photography, visual storytelling and image-making.
-- 🎬 **Filmmaking** — audiovisual production, cinematic language and visual narratives.
-- 💻 **Development** — learning and building software projects and digital solutions.
-- 🔐 **Cybersecurity** — exploring ethical hacking, security fundamentals and responsible digital practices.
+My work moves between image-making, storytelling and software.
 
-I see creativity and technology as complementary ways to understand problems, communicate ideas and make things that matter.
+Photography and filmmaking shape how I observe, frame and communicate ideas. Development gives me another way to explore those ideas: by designing systems, solving problems and building useful digital experiences.
 
----
+I’m interested in the space between disciplines — where a strong visual concept can meet thoughtful technology.
 
-## Selected Work
+## 02 / PRACTICE
 
-### Creative
+| Direction | Focus |
+| --- | --- |
+| **Visual storytelling** | Photography, image-making, composition and narrative. |
+| **Audiovisual production** | Filmmaking, cinematic language and moving image. |
+| **Creative technology** | Digital experiences, experimentation and practical tools. |
+| **Software development** | Learning, building and documenting software projects. |
+| **Cybersecurity** | Ethical hacking, security fundamentals and responsible practice. |
 
-- [Portafolio](https://github.com/alexzavallam/portafolio) — creative portfolio and visual work.
-- [Portfolio for Photographer](https://github.com/alexzavallam/portfolio-for-photographer) — a portfolio project focused on photography.
+## 03 / SELECTED PROJECTS
 
-### Development
+### Creative practice
 
-- [Web Gestión SAR](https://github.com/alexzavallam/webgestionSAR) — a web project related to rescue management.
-- [ForoHub](https://github.com/alexzavallam/ForoHub) — software development project.
-- [Literalura](https://github.com/alexzavallam/Literalura) — programming project.
-- [Currency Converter](https://github.com/alexzavallam/conversor-de-monedas) — currency conversion project.
-- [Amigo Secreto](https://github.com/alexzavallam/AmigoSecreto) — interactive programming project.
+- **[Portafolio](https://github.com/alexzavallam/portafolio)** — a space for creative work and ongoing practice.
+- **[Portfolio for Photographer](https://github.com/alexzavallam/portfolio-for-photographer)** — a photography-focused portfolio project.
 
-### Cybersecurity
+### Software & digital experiences
 
-- [Ethical Hacking](https://github.com/alexzavallam/alexis-zavalla-hacking-etico) — learning and exploration in ethical hacking.
+- **[Web Gestión SAR](https://github.com/alexzavallam/webgestionSAR)** — a digital project exploring tools for search-and-rescue team coordination.
+- **[ForoHub](https://github.com/alexzavallam/ForoHub)** — a software development project.
+- **[Literalura](https://github.com/alexzavallam/Literalura)** — a programming project.
+- **[Currency Converter](https://github.com/alexzavallam/conversor-de-monedas)** — a currency conversion application.
+- **[Amigo Secreto](https://github.com/alexzavallam/AmigoSecreto)** — an interactive programming project.
 
-Project documentation describes each repository's actual scope, implementation and current status.
+### Security research & learning
 
----
+- **[Ethical Hacking](https://github.com/alexzavallam/alexis-zavalla-hacking-etico)** — a learning space for ethical hacking and security fundamentals.
 
-## Current Interests
+> Each repository is a work in progress. Its documentation is the source of truth for scope, implementation and current status.
 
-- Software development and application design.
-- Cybersecurity fundamentals and ethical security testing.
-- Creative technology and interactive experiences.
-- Digital workflows and automation.
-- Photography, filmmaking and visual storytelling.
+## 04 / CURRENT CURIOSITIES
 
----
+- Creative coding and technology-led storytelling.
+- Software architecture and application design.
+- Cybersecurity and responsible security testing.
+- Digital workflows, automation and useful tools.
+- Photography, cinema, landscapes and the human stories connected to places.
 
-## Beyond the Screen
+## 05 / ELSEWHERE
 
-I’m interested in cinema, travel, mountains, outdoor exploration and the stories that connect people with places. Photography and filmmaking remain central to how I observe and document the world.
+Beyond the screen, I’m drawn to cinema, travel, mountains and outdoor exploration. These interests continue to influence how I see, document and tell stories.
 
----
-
-## Connect
+## 06 / CONNECT
 
 - **GitHub:** [@alexzavallam](https://github.com/alexzavallam)
-- **Creative work:** [Portafolio](https://github.com/alexzavallam/portafolio)
-- **Photography portfolio project:** [Portfolio for Photographer](https://github.com/alexzavallam/portfolio-for-photographer)
-
-For professional enquiries and collaborations, feel free to reach out through GitHub.
+- **Creative portfolio:** [Portafolio](https://github.com/alexzavallam/portafolio)
+- **Photography project:** [Portfolio for Photographer](https://github.com/alexzavallam/portfolio-for-photographer)
 
 ---
 
-*Creativity shapes the vision. Technology makes it possible.*
+*Observe with intention. Tell stories with clarity. Build with purpose.*

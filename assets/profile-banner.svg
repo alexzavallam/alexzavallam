@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
+<title id="title">Alex Zavalla — Cinematic Profile Banner</title>
+<desc id="desc">A cinematic navy mountain landscape with the name Alex Zavalla and a creative technology tagline.</desc>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".58" stop-color="#172d48"/><stop offset="1" stop-color="#64758a"/></linearGradient>
+  <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#172b43" stop-opacity="0"/><stop offset=".72" stop-color="#d4bda5" stop-opacity=".55"/><stop offset="1" stop-color="#d4bda5" stop-opacity=".05"/></linearGradient>
+  <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#53677d"/><stop offset="1" stop-color="#101c2c"/></linearGradient>
+  <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#061222" stop-opacity=".96"/><stop offset=".64" stop-color="#061222" stop-opacity=".52"/><stop offset="1" stop-color="#061222" stop-opacity=".08"/></linearGradient>
+</defs>
+<rect width="1500" height="500" fill="url(#sky)"/>
+<path d="M0 310 C220 260 360 330 560 280 S930 250 1120 210 S1370 190 1500 225 V500 H0Z" fill="url(#horizon)"/>
+<path d="M540 500 720 255 790 315 920 135 1005 245 1090 180 1240 340 1370 245 1500 355 V500Z" fill="#24364a"/>
+<path d="m720 255 70 60 130-180 85 110-56-29-31 23-42-64-42 84-45-24-31 54Z" fill="#b8c4ce" opacity=".76"/>
+<path d="m790 315 130-180 85 110-56-29-31 23-42-64-42 84-45-24-31 54Z" fill="#e2e6e8" opacity=".58"/>
+<path d="M300 500 520 325 640 365 790 285 900 370 1040 300 1210 395 1370 325 1500 390 V500Z" fill="url(#ridge)"/>
+<path d="M0 500 180 385 330 420 510 340 690 420 830 355 1010 450 1190 370 1370 435 1500 400 V500Z" fill="#101d2d"/>
+<path d="M0 420 C250 385 380 450 620 415 S980 380 1210 420 S1400 390 1500 405" fill="none" stroke="#aebdca" stroke-opacity=".22" stroke-width="2"/>
+<rect width="1500" height="500" fill="url(#shade)"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f2f4f6">
+  <text x="92" y="205" font-size="70" font-weight="500" letter-spacing="13">ALEX ZAVALLA</text>
+  <text x="96" y="264" font-size="22" font-weight="600" letter-spacing="3.2" fill="#c4cfda">CREATIVE TECHNOLOGIST · PHOTOGRAPHER · FILMMAKER · DEVELOPER</text>
+  <path d="M96 302 H238" stroke="#8fa8c2" stroke-width="3"/>
+  <text x="96" y="354" font-size="25" font-style="italic" fill="#e0e5eb">Combining visual storytelling, creative thinking and technology.</text>
+</g>
+</svg>
